@@ -1,0 +1,52 @@
+{
+  "type": "footer",
+  "name": "t:names.footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "background_color": "#073F49",
+        "text_color": "#FFFFFF",
+        "vertical_padding": 36,
+        "menus_toggle": false,
+        "footer_payments_show": true,
+        "footer_shipping_show": true,
+        "section_width": "page",
+        "horizontal_padding": 0
+      },
+      "blocks": {
+        "institutional": {
+          "type": "footer-institutional",
+          "settings": {
+            "description": "<p>Amor, cuidado e tudo o que seu pet precisa para viver melhor.</p>",
+            "logo_height": 52,
+            "show_contact": true,
+            "show_social": true
+          }
+        },
+        "menu_institucional": {
+          "type": "footer-menu",
+          "settings": {
+            "title": "Collie Pets",
+            "menu": "navigation"
+          }
+        },
+        "menu_ajuda": {
+          "type": "footer-menu",
+          "settings": {
+            "title": "Precisa de ajuda?",
+            "menu": "footer"
+          }
+        }
+      },
+      "block_order": [
+        "institutional",
+        "menu_institucional",
+        "menu_ajuda"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "collie_hero": {
+      "type": "collie-hero",
+      "settings": {
+        "kicker": "A vida deles merece mais carinho",
+        "title": "Tudo para o bem-estar do",
+        "title_accent": "seu pet.",
+        "description": "Os favoritos de quem ama cuidar. Qualidade, diversão e carinho em cada escolha.",
+        "cta_label": "Descubra os favoritos",
+        "cta_link": "/produtos/"
+      }
+    },
+    "collie_benefits": {
+      "type": "collie-benefits",
+      "settings": {
+        "b1_icon": "truck",
+        "b1_title": "Entrega para todo o Brasil",
+        "b1_text": "Mais praticidade no seu dia",
+        "b2_icon": "shield",
+        "b2_title": "Compra protegida",
+        "b2_text": "Segurança em cada pedido",
+        "b3_icon": "card",
+        "b3_title": "Parcele em até 12x",
+        "b3_text": "Conforme condições de pagamento",
+        "b4_icon": "headset",
+        "b4_title": "Conte com a gente",
+        "b4_text": "Atendimento especializado"
+      }
+    },
+    "collie_bestsellers": {
+      "type": "collie-product-shelf",
+      "settings": {
+        "kicker": "Os queridinhos dos nossos clientes",
+        "title": "Mais vendidos",
+        "view_all_label": "Ver todos",
+        "view_all_link": "/produtos/",
+        "icon": "paw"
+      },
+      "blocks": {
+        "products_best": {
+          "type": "products",
+          "settings": {
+            "products_source": {
+              "kind": "collection",
+              "id": "primary"
+            },
+            "max_products": 12,
+            "format": "grid",
+            "columns": "4",
+            "columns_mobile": "2"
+          }
+        }
+      },
+      "block_order": [
+        "products_best"
+      ]
+    },
+    "collie_offers": {
+      "type": "collie-product-shelf",
+      "settings": {
+        "kicker": "Oportunidades para cuidar mais",
+        "title": "Ofertas especiais",
+        "view_all_label": "Ver ofertas",
+        "view_all_link": "/produtos/",
+        "icon": "percent"
+      },
+      "blocks": {
+        "products_offers": {
+          "type": "products",
+          "settings": {
+            "products_source": {
+              "kind": "collection",
+              "id": "sale"
+            },
+            "max_products": 12,
+            "format": "grid",
+            "columns": "4",
+            "columns_mobile": "2"
+          }
+        }
+      },
+      "block_order": [
+        "products_offers"
+      ]
+    },
+    "collie_categories": {
+      "type": "collie-categories",
+      "settings": {
+        "title": "Um carinho para cada necessidade",
+        "kicker": "Encontre tudo com facilidade"
+      },
+      "blocks": {
+        "dogs": {
+          "type": "collie-category-item",
+          "settings": {
+            "title": "Cães",
+            "link": "/caes-1oaci/"
+          }
+        },
+        "cats": {
+          "type": "collie-category-item",
+          "settings": {
+            "title": "Gatos",
+            "link": "/gatos-1ew05/"
+          }
+        },
+        "toys": {
+          "type": "collie-category-item",
+          "settings": {
+            "title": "Brinquedos",
+            "link": "/brinquedos-1crnv/"
+          }
+        },
+        "accessories": {
+          "type": "collie-category-item",
+          "settings": {
+            "title": "Acessórios",
+            "link": "/acessorios-7bh6t/"
+          }
+        },
+        "grooming": {
+          "type": "collie-category-item",
+          "settings": {
+            "title": "Higiene",
+            "link": "/higiene-19ody/"
+          }
+        },
+        "food": {
+          "type": "collie-category-item",
+          "settings": {
+            "title": "Ração",
+            "link": "/racao-w9jf7/"
+          }
+        }
+      },
+      "block_order": [
+        "dogs",
+        "cats",
+        "toys",
+        "accessories",
+        "grooming",
+        "food"
+      ]
+    },
+    "collie_manifesto": {
+      "type": "collie-manifesto",
+      "settings": {
+        "kicker": "O amor está nos detalhes",
+        "title": "Porque eles merecem",
+        "title_accent": "o melhor...",
+        "description": "Mais alegria, mais conforto e muito amor em cada descoberta.",
+        "cta_label": "Conheça nossas escolhas",
+        "cta_link": "/produtos/"
+      }
+    },
+    "collie_chosen": {
+      "type": "collie-product-shelf",
+      "settings": {
+        "kicker": "Selecionados com carinho",
+        "title": "Escolhidos da Collie",
+        "view_all_label": "Ver todos",
+        "view_all_link": "/produtos/",
+        "icon": "paw"
+      },
+      "blocks": {
+        "products_chosen": {
+          "type": "products",
+          "settings": {
+            "products_source": {
+              "kind": "collection",
+              "id": "new"
+            },
+            "max_products": 12,
+            "format": "grid",
+            "columns": "4",
+            "columns_mobile": "2"
+          }
+        }
+      },
+      "block_order": [
+        "products_chosen"
+      ]
+    },
+    "collie_feature": {
+      "type": "collie-feature",
+      "settings": {
+        "heading": "Você precisa conhecer",
+        "badge": "Destaque da semana",
+        "title": "Fonte Bebedouro Inteligente",
+        "description": "Água sempre fresquinha para incentivar a hidratação do seu melhor amigo.",
+        "point_1": "Fluxo de água contínuo",
+        "point_2": "Perfeita para cães e gatos",
+        "point_3": "Fácil de higienizar",
+        "cta_label": "Quero conhecer",
+        "trust_line": "",
+        "kicker": "Um produto, muitos motivos para amar",
+        "use_bundled_image": true
+      }
+    },
+    "collie_brands": {
+      "type": "collie-brands",
+      "settings": {
+        "title": "Marcas parceiras",
+        "kicker": "Qualidade em cada escolha"
+      },
+      "blocks": {
+        "brand1": {
+          "type": "collie-brand-item",
+          "settings": {
+            "name": "ROYAL CANIN"
+          }
+        },
+        "brand2": {
+          "type": "collie-brand-item",
+          "settings": {
+            "name": "Purina"
+          }
+        },
+        "brand3": {
+          "type": "collie-brand-item",
+          "settings": {
+            "name": "PremieRpet"
+          }
+        },
+        "brand4": {
+          "type": "collie-brand-item",
+          "settings": {
+            "name": "Pet Society"
+          }
+        },
+        "brand5": {
+          "type": "collie-brand-item",
+          "settings": {
+            "name": "KONG"
+          }
+        },
+        "brand6": {
+          "type": "collie-brand-item",
+          "settings": {
+            "name": "Pet Games"
+          }
+        }
+      },
+      "block_order": [
+        "brand1",
+        "brand2",
+        "brand3",
+        "brand4",
+        "brand5",
+        "brand6"
+      ]
+    },
+    "collie_newsletter": {
+      "type": "collie-newsletter",
+      "settings": {
+        "kicker": "Faça parte da nossa família",
+        "title": "Novidades que fazem o rabinho balançar.",
+        "description": "Receba novidades, lançamentos e dicas de cuidado.",
+        "placeholder": "Seu melhor e-mail",
+        "button": "Quero receber"
+      }
+    }
+  },
+  "order": [
+    "collie_hero",
+    "collie_benefits",
+    "collie_bestsellers",
+    "collie_offers",
+    "collie_categories",
+    "collie_manifesto",
+    "collie_chosen",
+    "collie_feature",
+    "collie_brands",
+    "collie_newsletter"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "type": "header",
+  "name": "t:names.header",
+  "sections": {
+    "announcement_bar": {
+      "type": "announcement-bar",
+      "settings": {
+        "background_color": "#084954",
+        "text_color": "#FDFAF6",
+        "animation": "none",
+        "section_width": "page",
+        "vertical_padding": 10,
+        "horizontal_padding": 24
+      },
+      "blocks": {
+        "frete": {
+          "type": "announcement",
+          "settings": {
+            "text": "Frete grátis a partir de <strong>R$ 349,99</strong>"
+          }
+        },
+        "brinde": {
+          "type": "announcement",
+          "settings": {
+            "text": "Brinde secreto a partir de <strong>R$ 199,99</strong>"
+          }
+        },
+        "seguro": {
+          "type": "announcement",
+          "settings": {
+            "text": "Compra segura"
+          }
+        }
+      },
+      "block_order": [
+        "frete",
+        "brinde",
+        "seguro"
+      ]
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_position_desktop": "left",
+        "nav_position_desktop": "below_logo",
+        "section_width": "page",
+        "vertical_padding": 14,
+        "horizontal_padding": 0,
+        "use_different_mobile_padding": true,
+        "vertical_padding_mobile": 12,
+        "horizontal_padding_mobile": 16
+      },
+      "blocks": {
+        "logo": {
+          "type": "header-logo",
+          "settings": {
+            "height": 64,
+            "use_different_mobile_height": true,
+            "height_mobile": 40
+          }
+        },
+        "utilities": {
+          "type": "header-utilities",
+          "settings": {
+            "format": "icons",
+            "search_type": "expanded",
+            "cart_icon": "bag",
+            "show_languages_header": false,
+            "show_account_mobile": true
+          }
+        },
+        "navigation": {
+          "type": "header-navigation",
+          "settings": {
+            "nav_uppercase": false,
+            "show_categories_link": true,
+            "show_mobile_categories": true,
+            "nav_alignment_desktop": "center",
+            "vertical_padding": 8,
+            "nav_divider_color": "transparent",
+            "show_secondary_menu": false
+          }
+        }
+      },
+      "block_order": [
+        "logo",
+        "navigation",
+        "utilities"
+      ]
+    }
+  },
+  "order": [
+    "announcement_bar",
+    "header"
+  ]
+}

@@ -1,0 +1,84 @@
+# Nuvemshop / Tiendanube CLI credentials (never commit)
+.nuvem
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Dependencies / package managers (if tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+vendor/
+
+# Build / cache / temp
+dist/
+build/
+.cache/
+.tmp/
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Cursor / local agent noise
+.cursor/
+.claude/
+
+# --- Not part of the theme kit ---
+# Local dated theme snapshots
+backup-tema-*/
+
+# Design / preview package (not the live theme)
+ColliePets_Nuvemshop/
+
+# Root preview HTML and mockup screenshots
+ColliePets_PREVIEW*.html
+*PREVIEW*.html
+preview-*.png
+preview-*.jpg
+preview-*.webp
+
+# Root brand/reference assets (theme assets live under tema-loja/static)
+/collie-logo.png
+/collie-logo.svg
+/logo1.png
